@@ -1,9 +1,9 @@
 {
-  "versionCode": 10101,
-  "versionName": "1.1.1",
+  "versionCode": 10200,
+  "versionName": "1.2.0",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/RistoranteRootApp.apk",
-  "note": "Rilascio nuova versione",
-  "noteVersione": "Rilascio nuova versione",
-  "dataRilascio": "02/12/2026 07:06"
+  "note": "Aggiornamento automatico Console Master Root.",
+  "noteVersione": "Aggiornamento automatico Console Master Root.",
+  "dataRilascio": "02/12/2026 11:23"
 }
