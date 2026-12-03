@@ -2,11 +2,11 @@
   "idCliente": "testVittorio000",
   "nomeCognomeCliente": "Vittorio Test",
   "nomeRistorante": "Ristorante Test",
-  "versionCode": 10200,
-  "versionName": "1.2.0",
+  "versionCode": 10201,
+  "versionName": "1.2.1",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_testVittorio000.apk",
   "note": "Nuove funzionalità e miglioramenti di stabilità.",
   "noteVersione": "Nuove funzionalità e miglioramenti di stabilità.",
-  "dataRilascio": "02/12/2026 13:17"
+  "dataRilascio": "03/12/2026 05:45"
 }
