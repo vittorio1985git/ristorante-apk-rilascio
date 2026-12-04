@@ -2,11 +2,11 @@
   "idCliente": "fraBitonti001",
   "nomeCognomeCliente": "Francesco Bitonti",
   "nomeRistorante": "Gestione St James",
-  "versionCode": 10402,
-  "versionName": "1.4.2",
+  "versionCode": 10403,
+  "versionName": "1.4.3",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_fraBitonti001.apk",
   "note": "Nuove funzionalità e miglioramenti di stabilità.",
   "noteVersione": "Nuove funzionalità e miglioramenti di stabilità.",
-  "dataRilascio": "04/12/2026 10:28"
+  "dataRilascio": "04/12/2026 14:24"
 }
