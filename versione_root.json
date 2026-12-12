@@ -1,9 +1,9 @@
 {
-  "versionCode": 10405,
-  "versionName": "1.4.5",
+  "versionCode": 10407,
+  "versionName": "1.4.7",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/RistoranteRootApp.apk",
-  "note": "Aggiornamento automatico Console Master Root.",
-  "noteVersione": "Aggiornamento automatico Console Master Root.",
-  "dataRilascio": "11/12/2026 17:24"
+  "note": "Console Root: attivazione, verifica chiave e limiti giornalieri per Auto IA.",
+  "noteVersione": "Console Root: attivazione, verifica chiave e limiti giornalieri per Auto IA.",
+  "dataRilascio": "12/12/2026 12:55"
 }
