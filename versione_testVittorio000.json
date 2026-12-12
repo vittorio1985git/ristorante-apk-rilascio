@@ -2,11 +2,11 @@
   "idCliente": "testVittorio000",
   "nomeCognomeCliente": "Vittorio Test",
   "nomeRistorante": "Ristorante Test",
-  "versionCode": 10409,
-  "versionName": "1.4.9",
+  "versionCode": 10500,
+  "versionName": "1.5.0",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_testVittorio000.apk",
   "note": "Pianta della sala: pareti interne collegabili, nuovi arredi e Auto IA con 4 proposte e nota del titolare.",
   "noteVersione": "Pianta della sala: pareti interne collegabili, nuovi arredi e Auto IA con 4 proposte e nota del titolare.",
-  "dataRilascio": "11/12/2026 18:12"
+  "dataRilascio": "12/12/2026 09:16"
 }
