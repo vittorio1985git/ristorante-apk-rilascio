@@ -2,11 +2,11 @@
   "idCliente": "fraBitonti001",
   "nomeCognomeCliente": "Francesco Bitonti",
   "nomeRistorante": "Gestione St James",
-  "versionCode": 10503,
-  "versionName": "1.5.3",
+  "versionCode": 10504,
+  "versionName": "1.5.4",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_fraBitonti001.apk",
-  "note": "Rotazione e schermate in orizzontale, card Magazzino di nuovo visibile e tasto INDIETRO nelle Prenotazioni in orizzontale.",
-  "noteVersione": "Rotazione e schermate in orizzontale, card Magazzino di nuovo visibile e tasto INDIETRO nelle Prenotazioni in orizzontale.",
-  "dataRilascio": "15/12/2026 16:26"
+  "note": "Linguetta laterale degli strumenti mai sotto i tasti di navigazione del telefono.",
+  "noteVersione": "Linguetta laterale degli strumenti mai sotto i tasti di navigazione del telefono.",
+  "dataRilascio": "15/12/2026 17:08"
 }
