@@ -2,11 +2,11 @@
   "idCliente": "testVittorio000",
   "nomeCognomeCliente": "Vittorio Test",
   "nomeRistorante": "Ristorante Test",
-  "versionCode": 10502,
-  "versionName": "1.5.2",
+  "versionCode": 10503,
+  "versionName": "1.5.3",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_testVittorio000.apk",
-  "note": "Pianta della sala Auto IA: panche da più divanetti affiancati (anche misti), compattazione posti su divanetti in necessità e tasto Annulla in + Ingrediente.",
-  "noteVersione": "Pianta della sala Auto IA: panche da più divanetti affiancati (anche misti), compattazione posti su divanetti in necessità e tasto Annulla in + Ingrediente.",
-  "dataRilascio": "15/12/2026 07:48"
+  "note": "Rotazione e schermate in orizzontale, card Magazzino di nuovo visibile e tasto INDIETRO nelle Prenotazioni in orizzontale.",
+  "noteVersione": "Rotazione e schermate in orizzontale, card Magazzino di nuovo visibile e tasto INDIETRO nelle Prenotazioni in orizzontale.",
+  "dataRilascio": "15/12/2026 16:26"
 }
