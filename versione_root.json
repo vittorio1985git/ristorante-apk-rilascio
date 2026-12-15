@@ -3,7 +3,7 @@
   "versionName": "1.4.7",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/RistoranteRootApp.apk",
-  "note": "Console Root: attivazione, verifica chiave e limiti giornalieri per Auto IA.",
-  "noteVersione": "Console Root: attivazione, verifica chiave e limiti giornalieri per Auto IA.",
-  "dataRilascio": "12/12/2026 12:55"
+  "note": "Console Root: spunta e colonna COMPONIBILE per i piatti da comporre nel menu cliente.",
+  "noteVersione": "Console Root: spunta e colonna COMPONIBILE per i piatti da comporre nel menu cliente.",
+  "dataRilascio": "15/12/2026 07:46"
 }
