@@ -2,11 +2,11 @@
   "idCliente": "fraBitonti001",
   "nomeCognomeCliente": "Francesco Bitonti",
   "nomeRistorante": "Gestione St James",
-  "versionCode": 10504,
-  "versionName": "1.5.4",
+  "versionCode": 10505,
+  "versionName": "1.5.5",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_fraBitonti001.apk",
-  "note": "Linguetta laterale degli strumenti mai sotto i tasti di navigazione del telefono.",
-  "noteVersione": "Linguetta laterale degli strumenti mai sotto i tasti di navigazione del telefono.",
-  "dataRilascio": "15/12/2026 17:08"
+  "note": "Niente più messaggi di errore Firebase dopo l'uscita e pagine più leggere.",
+  "noteVersione": "Niente più messaggi di errore Firebase dopo l'uscita e pagine più leggere.",
+  "dataRilascio": "15/12/2026 18:57"
 }
