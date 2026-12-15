@@ -2,11 +2,11 @@
   "idCliente": "testVittorio000",
   "nomeCognomeCliente": "Vittorio Test",
   "nomeRistorante": "Ristorante Test",
-  "versionCode": 10501,
-  "versionName": "1.5.1",
+  "versionCode": 10502,
+  "versionName": "1.5.2",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_testVittorio000.apk",
-  "note": "Piatti da comporre (es. Panino a piacere) e tasto Copia sui piatti della Comanda.",
-  "noteVersione": "Piatti da comporre (es. Panino a piacere) e tasto Copia sui piatti della Comanda.",
-  "dataRilascio": "12/12/2026 13:01"
+  "note": "Pianta della sala Auto IA: panche da più divanetti affiancati (anche misti), compattazione posti su divanetti in necessità e tasto Annulla in + Ingrediente.",
+  "noteVersione": "Pianta della sala Auto IA: panche da più divanetti affiancati (anche misti), compattazione posti su divanetti in necessità e tasto Annulla in + Ingrediente.",
+  "dataRilascio": "15/12/2026 07:48"
 }
