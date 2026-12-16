@@ -1,9 +1,9 @@
 {
-  "versionCode": 10408,
-  "versionName": "1.4.8",
+  "versionCode": 10409,
+  "versionName": "1.4.9",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/RistoranteRootApp.apk",
-  "note": "Console Root: spunta e colonna COMPONIBILE per i piatti da comporre nel menu cliente.",
-  "noteVersione": "Console Root: spunta e colonna COMPONIBILE per i piatti da comporre nel menu cliente.",
-  "dataRilascio": "15/12/2026 16:16"
+  "note": "Console Root: rotazione fluida e schermata compatta in orizzontale.",
+  "noteVersione": "Console Root: rotazione fluida e schermata compatta in orizzontale.",
+  "dataRilascio": "16/12/2026 18:34"
 }
