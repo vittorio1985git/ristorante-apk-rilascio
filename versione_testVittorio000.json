@@ -2,11 +2,11 @@
   "idCliente": "testVittorio000",
   "nomeCognomeCliente": "Vittorio Test",
   "nomeRistorante": "Ristorante Test",
-  "versionCode": 10506,
-  "versionName": "1.5.6",
+  "versionCode": 10507,
+  "versionName": "1.5.7",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_testVittorio000.apk",
-  "note": "Pianta della sala e Magazzino ora in Gestione, scelta sezione più chiara nei Consigliati e ritocchi grafici in Cassa, Prenotazioni, Magazzino e Pianta della sala.",
-  "noteVersione": "Pianta della sala e Magazzino ora in Gestione, scelta sezione più chiara nei Consigliati e ritocchi grafici in Cassa, Prenotazioni, Magazzino e Pianta della sala.",
-  "dataRilascio": "16/12/2026 19:39"
+  "note": "Intestazioni, tasti e card un po' più grandi in orizzontale e linguette laterali più lontane dai tasti di navigazione, schermo sempre acceso in Cassa e nei reparti, login più leggero.",
+  "noteVersione": "Intestazioni, tasti e card un po' più grandi in orizzontale e linguette laterali più lontane dai tasti di navigazione, schermo sempre acceso in Cassa e nei reparti, login più leggero.",
+  "dataRilascio": "17/12/2026 16:35"
 }
