@@ -2,11 +2,11 @@
   "idCliente": "testVittorio000",
   "nomeCognomeCliente": "Vittorio Test",
   "nomeRistorante": "Ristorante Test",
-  "versionCode": 10507,
-  "versionName": "1.5.7",
+  "versionCode": 10508,
+  "versionName": "1.5.8",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_testVittorio000.apk",
-  "note": "Intestazioni, tasti e card un po' più grandi in orizzontale e linguette laterali più lontane dai tasti di navigazione, schermo sempre acceso in Cassa e nei reparti, login più leggero.",
-  "noteVersione": "Intestazioni, tasti e card un po' più grandi in orizzontale e linguette laterali più lontane dai tasti di navigazione, schermo sempre acceso in Cassa e nei reparti, login più leggero.",
-  "dataRilascio": "17/12/2026 16:35"
+  "note": "Divanetti della chat Auto IA più sensati (contro il muro, posti reali e tavolate equilibrate), tastiera che si chiude toccando fuori o con Fatto, card un po' più alte in orizzontale.",
+  "noteVersione": "Divanetti della chat Auto IA più sensati (contro il muro, posti reali e tavolate equilibrate), tastiera che si chiude toccando fuori o con Fatto, card un po' più alte in orizzontale.",
+  "dataRilascio": "17/12/2026 20:11"
 }
