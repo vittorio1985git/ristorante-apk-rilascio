@@ -2,11 +2,11 @@
   "idCliente": "testVittorio000",
   "nomeCognomeCliente": "Vittorio Test",
   "nomeRistorante": "Ristorante Test",
-  "versionCode": 10508,
-  "versionName": "1.5.8",
+  "versionCode": 10509,
+  "versionName": "1.5.9",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_testVittorio000.apk",
-  "note": "Divanetti della chat Auto IA più sensati (contro il muro, posti reali e tavolate equilibrate), tastiera che si chiude toccando fuori o con Fatto, card un po' più alte in orizzontale.",
-  "noteVersione": "Divanetti della chat Auto IA più sensati (contro il muro, posti reali e tavolate equilibrate), tastiera che si chiude toccando fuori o con Fatto, card un po' più alte in orizzontale.",
-  "dataRilascio": "17/12/2026 20:11"
+  "note": "Prenotazioni: nel riquadro del tetto anche i tavoli vuoti e i posti che mancano al tetto.",
+  "noteVersione": "Prenotazioni: nel riquadro del tetto anche i tavoli vuoti e i posti che mancano al tetto.",
+  "dataRilascio": "18/12/2026 07:52"
 }
