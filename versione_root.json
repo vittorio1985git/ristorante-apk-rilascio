@@ -1,9 +1,9 @@
 {
-  "versionCode": 10409,
-  "versionName": "1.4.9",
+  "versionCode": 10500,
+  "versionName": "1.5.0",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/RistoranteRootApp.apk",
-  "note": "Console Root: rotazione fluida e schermata compatta in orizzontale.",
-  "noteVersione": "Console Root: rotazione fluida e schermata compatta in orizzontale.",
-  "dataRilascio": "16/12/2026 18:34"
+  "note": "Console Root: descrizioni di Magazzino e Pianta della sala aggiornate (le card ora sono in Gestione).",
+  "noteVersione": "Console Root: descrizioni di Magazzino e Pianta della sala aggiornate (le card ora sono in Gestione).",
+  "dataRilascio": "20/12/2026 15:03"
 }
