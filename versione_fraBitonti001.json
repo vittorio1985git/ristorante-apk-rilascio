@@ -2,11 +2,11 @@
   "idCliente": "fraBitonti001",
   "nomeCognomeCliente": "Francesco Bitonti",
   "nomeRistorante": "Gestione St James",
-  "versionCode": 10509,
-  "versionName": "1.5.9",
+  "versionCode": 10600,
+  "versionName": "1.6.0",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_fraBitonti001.apk",
-  "note": "Prenotazioni: nel riquadro del tetto anche i tavoli vuoti e i posti che mancano al tetto.",
-  "noteVersione": "Prenotazioni: nel riquadro del tetto anche i tavoli vuoti e i posti che mancano al tetto.",
-  "dataRilascio": "18/12/2026 07:52"
+  "note": "Aggiunte con descrizione (es. Aggiunta: salame piccante) con voci salvate, voci servite a fianco del piatto, voci del menu in ordine di numero e poi di nome, code di stampa in Impostazioni per il Titolare (riprova o elimina tutte).",
+  "noteVersione": "Aggiunte con descrizione (es. Aggiunta: salame piccante) con voci salvate, voci servite a fianco del piatto, voci del menu in ordine di numero e poi di nome, code di stampa in Impostazioni per il Titolare (riprova o elimina tutte).",
+  "dataRilascio": "20/12/2026 17:39"
 }
