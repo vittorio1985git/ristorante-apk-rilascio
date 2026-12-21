@@ -2,11 +2,11 @@
   "idCliente": "testVittorio000",
   "nomeCognomeCliente": "Vittorio Test",
   "nomeRistorante": "Ristorante Test",
-  "versionCode": 10600,
-  "versionName": "1.6.0",
+  "versionCode": 10602,
+  "versionName": "1.6.2",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_testVittorio000.apk",
-  "note": "Aggiunte con descrizione (es. Aggiunta: salame piccante) con voci salvate, voci servite a fianco del piatto, voci del menu in ordine di numero e poi di nome, code di stampa in Impostazioni per il Titolare (riprova o elimina tutte).",
-  "noteVersione": "Aggiunte con descrizione (es. Aggiunta: salame piccante) con voci salvate, voci servite a fianco del piatto, voci del menu in ordine di numero e poi di nome, code di stampa in Impostazioni per il Titolare (riprova o elimina tutte).",
-  "dataRilascio": "20/12/2026 17:39"
+  "note": " da Ordine dettagliato, barra in basso INDIETRO | AGGIUNGI | SALVA più larga.",
+  "noteVersione": " da Ordine dettagliato, barra in basso INDIETRO | AGGIUNGI | SALVA più larga.",
+  "dataRilascio": "21/12/2026 16:59"
 }
