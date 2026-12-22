@@ -2,11 +2,11 @@
   "idCliente": "testVittorio000",
   "nomeCognomeCliente": "Vittorio Test",
   "nomeRistorante": "Ristorante Test",
-  "versionCode": 10603,
-  "versionName": "1.6.3",
+  "versionCode": 10604,
+  "versionName": "1.6.4",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_testVittorio000.apk",
-  "note": "In orizzontale tasti in basso, card e intestazione un po' più alti; elenchi che non spingono più fuori gli ingredienti o i pulsanti (aggiunte del piatto, aggiornamento obbligatorio, sezioni del menu, aggiunte con descrizione); calcolatrice che si rimpicciolisce sui telefoni bassi; piatto da comporre anche dalla sezione Altro della Comanda.",
-  "noteVersione": "In orizzontale tasti in basso, card e intestazione un po' più alti; elenchi che non spingono più fuori gli ingredienti o i pulsanti (aggiunte del piatto, aggiornamento obbligatorio, sezioni del menu, aggiunte con descrizione); calcolatrice che si rimpicciolisce sui telefoni bassi; piatto da comporre anche dalla sezione Altro della Comanda.",
-  "dataRilascio": "21/12/2026 20:50"
+  "note": "Cassa: totale del conto sempre visibile per intero anche con cifre alte sia in verticale che in orizzontale; in Ordine dettagliato i piatti con aggiunte mostrano anche il prezzo base del piatto tra parentesi; importi con centesimi (€ 0,00) ovunque anche nel banner Home, in Chiudi servizio e nei Report.",
+  "noteVersione": "Cassa: totale del conto sempre visibile per intero anche con cifre alte sia in verticale che in orizzontale; in Ordine dettagliato i piatti con aggiunte mostrano anche il prezzo base del piatto tra parentesi; importi con centesimi (€ 0,00) ovunque anche nel banner Home, in Chiudi servizio e nei Report.",
+  "dataRilascio": "22/12/2026 07:38"
 }
