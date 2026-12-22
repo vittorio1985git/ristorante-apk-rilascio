@@ -2,11 +2,11 @@
   "idCliente": "fraBitonti001",
   "nomeCognomeCliente": "Francesco Bitonti",
   "nomeRistorante": "Gestione St James",
-  "versionCode": 10604,
-  "versionName": "1.6.4",
+  "versionCode": 10605,
+  "versionName": "1.6.5",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_fraBitonti001.apk",
-  "note": "Cassa: totale del conto sempre visibile per intero anche con cifre alte sia in verticale che in orizzontale; in Ordine dettagliato i piatti con aggiunte mostrano anche il prezzo base del piatto tra parentesi; importi con centesimi (€ 0,00) ovunque anche nel banner Home, in Chiudi servizio e nei Report.",
-  "noteVersione": "Cassa: totale del conto sempre visibile per intero anche con cifre alte sia in verticale che in orizzontale; in Ordine dettagliato i piatti con aggiunte mostrano anche il prezzo base del piatto tra parentesi; importi con centesimi (€ 0,00) ovunque anche nel banner Home, in Chiudi servizio e nei Report.",
-  "dataRilascio": "22/12/2026 07:38"
+  "note": "Cassa: in Ordine dettagliato quando un piatto viene segnato 'Non paga' (violetto), il tasto diventa 'Paga' su sfondo blu per rimetterlo in pagamento.",
+  "noteVersione": "Cassa: in Ordine dettagliato quando un piatto viene segnato 'Non paga' (violetto), il tasto diventa 'Paga' su sfondo blu per rimetterlo in pagamento.",
+  "dataRilascio": "22/12/2026 16:33"
 }
