@@ -2,11 +2,11 @@
   "idCliente": "testVittorio000",
   "nomeCognomeCliente": "Vittorio Test",
   "nomeRistorante": "Ristorante Test",
-  "versionCode": 10607,
-  "versionName": "1.6.7",
+  "versionCode": 10608,
+  "versionName": "1.6.8",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_testVittorio000.apk",
-  "note": "Ingredienti: nuova opzione ⭐ Aggiunta Gold (descrizione facoltativa non salvata e prezzo deciso liberamente in Cassa, anche 0 €, con tasto Inserisci/Cambia prezzo). Aggiornare tutti i telefoni insieme: le versioni precedenti non conoscono le Aggiunte Gold.",
-  "noteVersione": "Ingredienti: nuova opzione ⭐ Aggiunta Gold (descrizione facoltativa non salvata e prezzo deciso liberamente in Cassa, anche 0 €, con tasto Inserisci/Cambia prezzo). Aggiornare tutti i telefoni insieme: le versioni precedenti non conoscono le Aggiunte Gold.",
-  "dataRilascio": "23/12/2026 08:37"
+  "note": "Cassa: tab '📋 Dal menu | ✍️ Voce libera' sia in Aggiungi piatto sia in Aggiungi ingrediente su un piatto, per inserire o modificare liberamente dicitura e prezzo sullo scontrino.",
+  "noteVersione": "Cassa: tab '📋 Dal menu | ✍️ Voce libera' sia in Aggiungi piatto sia in Aggiungi ingrediente su un piatto, per inserire o modificare liberamente dicitura e prezzo sullo scontrino.",
+  "dataRilascio": "25/12/2026 10:44"
 }
