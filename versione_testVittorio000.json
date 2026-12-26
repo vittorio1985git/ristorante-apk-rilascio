@@ -2,11 +2,11 @@
   "idCliente": "testVittorio000",
   "nomeCognomeCliente": "Vittorio Test",
   "nomeRistorante": "Ristorante Test",
-  "versionCode": 10608,
-  "versionName": "1.6.8",
+  "versionCode": 10700,
+  "versionName": "1.7.0",
   "obbligatorio": false,
   "urlApk": "https://raw.githubusercontent.com/vittorio1985git/ristorante-apk-rilascio/main/APK_testVittorio000.apk",
-  "note": "Cassa: tab '📋 Dal menu | ✍️ Voce libera' sia in Aggiungi piatto sia in Aggiungi ingrediente su un piatto, per inserire o modificare liberamente dicitura e prezzo sullo scontrino.",
-  "noteVersione": "Cassa: tab '📋 Dal menu | ✍️ Voce libera' sia in Aggiungi piatto sia in Aggiungi ingrediente su un piatto, per inserire o modificare liberamente dicitura e prezzo sullo scontrino.",
-  "dataRilascio": "25/12/2026 10:44"
+  "note": "Comanda: tasto ☰ accanto alla 🔍 con l'elenco di tutte le sezioni; pressione lunga sulla priorità anche per tutti i piatti da inviare. Cassa: Voce libera in Aggiungi piatto e + Ingrediente. Aggiornare tutti i telefoni insieme: le versioni precedenti non conoscono le Aggiunte Gold e le voci libere.",
+  "noteVersione": "Comanda: tasto ☰ accanto alla 🔍 con l'elenco di tutte le sezioni; pressione lunga sulla priorità anche per tutti i piatti da inviare. Cassa: Voce libera in Aggiungi piatto e + Ingrediente. Aggiornare tutti i telefoni insieme: le versioni precedenti non conoscono le Aggiunte Gold e le voci libere.",
+  "dataRilascio": "26/12/2026 10:03"
 }
